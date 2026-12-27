@@ -1,0 +1,22 @@
+name: calendar_vault
+description: Functional calendar app with a hidden WhatsApp/Telegram-style chat inside Settings.
+publish_to: 'none'
+version: 2.4.1+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  table_calendar: ^3.1.2
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
